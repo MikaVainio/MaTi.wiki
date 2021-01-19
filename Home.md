@@ -9,6 +9,10 @@ Virtuaalikone asennettiin VMWare NAT -verkkoon:
 
 ![VMWare NAT-verkko](https://github.com/MikaVainio/MaTi/blob/main/Docs/Pictures/VMWare-verkot.png)
 
+:warning: Kotikoneessa VMWare NAT-verkon osoite on erilainen kuin koulun koneissa. Sen osoitealue arvotaan asennuksen yhteydessä. Jos haluat käyttää samoja osoitteita avaa verkkoeditori `Edit - Virtualnetwork Editor`
+
+![Verkkoeditori](https://github.com/MikaVainio/MaTi/blob/main/Docs/Pictures/NWEditor.png)
+
 ## Windows-asetukset
 | Asetus | Arvo |
 |---|---|
